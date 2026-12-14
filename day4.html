@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+            color: white;
+        }
+    </style>
+  </head>
+  <body>
+    <!-- Rowspan, Colspan -->
+
+    <table
+      border="1px solid"
+      style="border-collapse: collapse"
+      cellpadding="50px"
+    >
+      <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th colspan="2">Sal/City</th>
+      </tr>
+
+      <tr>
+        <td>01</td>
+        <td>A</td>
+        <td rowspan="2">3k</td>
+        <td>Pune</td>
+      </tr>
+      <tr>
+        <td>02</td>
+        <td>A</td>
+        <!-- <td>3k</td> -->
+        <td>Blr</td>
+      </tr>
+      <tr>
+        <td>03</td>
+        <td>C</td>
+        <td>5k</td>
+        <td>Mumbai</td>
+      </tr>
+    </table>
+
+    <!--  Table2 -->
+
+    <table
+      border="1px solid"
+      style="border-collapse: collapse; margin-top: 100px"
+      cellpadding="50px"
+    >
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th
+          rowspan="3"
+          style="
+            writing-mode: vertical-lr;
+            text-orientation: upright;
+            padding: 20px;
+          "
+        >
+          WEB
+        </th>
+        <th>City</th>
+      </tr>
+
+      <tr>
+        <td>Abc</td>
+        <td>a@gmail.com</td>
+        <td>Pune</td>
+      </tr>
+
+      <tr>
+        <td rowspan="2">PQR</td>
+        <td>p@gmail.com</td>
+        <td>Thane</td>
+      </tr>
+      <tr>
+        <td>Q@gmail.com</td>
+        <td></td>
+        <td>Sangli</td>
+      </tr>
+    </table>
+
+    <!-- Adding audio -->
+    <!-- Imp attributes :  controls, autoplay, loop, muted -->
+
+    <audio
+      src="./audio.mp3"
+      controls
+      loop
+      autoplay
+      muted
+      style="margin-top: 50px"
+    ></audio>
+
+    <video src="./vid.mp4" controls loop muted width="500px"></video>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241985.74368023424!2d73.67321482744354!3d18.61784428651353!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bffe601fb9e7%3A0x611b7e51a0cb5459!2sBMW%20Bavaria%20Motors%20%7C%20Baner%2C%20Pune!5e0!3m2!1sen!2sin!4v1796974647313!5m2!1sen!2sin"
+      width="550"
+      height="450"
+      style="border: 0"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin"
+    ></iframe>
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/mUxzKVrSAjs?si=Q0VA9AD_4KdphVts" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <!-- Lists -->
+    <h1>Types of lists</h1>
+    <!-- Ordered list / Numbered list -->
+
+    <ol type="I">
+      <li>A</li>
+      <li>B</li>
+      <li>C</li>
+      <li>D</li>
+    </ol>
+
+    <!-- Unordered List / Bulletted list -->
+    <ul type="square">
+      <li>A</li>
+      <li>B</li>
+      <li>C</li>
+      <li>D</li>
+    </ul>
+
+    <!-- Description list / Definitive list -->
+
+    <!-- Details and summary tag in html -->
+
+    <dl>
+      <details>
+        <summary>Java</summary>
+        <dt>Java is the most enterprise used language</dt>
+     <dd>
+         <img
+          src="https://1000logos.net/wp-content/uploads/2020/09/Java-Logo.png"
+          alt=""
+          width="400px"
+        />
+     </dd>
+      <dd>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Error quae
+        delectus consequatur corrupti ducimus, eligendi labore similique impedit
+        pariatur tempore illo reiciendis iure at commodi molestiae placeat ipsam
+        eum omnis, sint aspernatur voluptate. Officiis est cum placeat, ut unde
+        voluptates. Velit corporis officiis sed voluptatem culpa blanditiis
+        neque ea nemo sapiente modi, inventore enim voluptate mollitia maiores
+        doloremque omnis dolores incidunt! Rerum beatae porro doloremque
+        reprehenderit provident adipisci repellendus dolorem fugiat alias, ad
+        at, nisi dignissimos repudiandae dolores consectetur iste numquam
+        eveniet praesentium impedit debitis amet quae ab perferendis. Modi et
+        nam quasi voluptatum minus natus dolor, quam mollitia incidunt!
+      </dd>
+    </dl>
+      </details>
+
+      <details>
+        <summary>Python</summary>
+        <dl>
+            <dt>Python is an awesome language</dt>
+            <dd>
+                <img src="https://images.seeklogo.com/logo-png/20/1/python-logo-png_seeklogo-207405.png" alt="">
+            </dd>
+
+            <dd>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore suscipit quibusdam ducimus eius sed omnis odio asperiores veniam, soluta repellendus alias maxime necessitatibus nihil, sunt, deserunt vitae quos quod! Suscipit repudiandae assumenda excepturi quas qui, incidunt veniam porro hic vero atque labore distinctio, odit ipsa architecto molestias ex corrupti. Error placeat earum esse iure beatae ab porro ut, ex omnis adipisci quas, exercitationem amet sequi non consectetur quisquam nesciunt provident. Numquam nisi eos, in debitis ea est eius, beatae quaerat consequatur fugiat dolores enim architecto, ipsam animi nostrum praesentium cum quasi? Vel sunt veritatis placeat atque nesciunt, error exercitationem! Blanditiis laboriosam eveniet illum, harum vero optio in, alias nulla officiis necessitatibus sint aspernatur eos fugiat voluptatibus nihil, labore sed officia ratione? Provident neque tempora libero expedita commodi! Ullam ipsam optio sapiente ratione qui quibusdam velit corporis rem delectus, rerum impedit, consequatur recusandae veniam id adipisci nostrum quam error hic tempore?</dd>
+        </dl>
+      </details>
+
+  </body>
+</html>
